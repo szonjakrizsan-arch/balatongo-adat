@@ -1,0 +1,28 @@
+{
+  "leiras": "BalatonGo – balatoni viharjelzés, vízhőmérséklet és vízszint. Automatikusan frissül.",
+  "viharjelzes": {
+    "medencek": {
+      "nyugati": 0,
+      "kozepso": 0,
+      "keleti": 0
+    },
+    "kiadva_utc": "2026-10-31T23:35:37Z",
+    "fajl": "irGa20261031_2335.txt.zip",
+    "forras": "Adatbázis: Meteorológiai Adattár, HungaroMet Nonprofit Zrt.",
+    "szezonban": false
+  },
+  "vizho": {
+    "allomas": "Siófok",
+    "ertek_c": 4.6,
+    "meres_utc": "2026-12-25T06:00:00Z",
+    "forras": "Az adatok az Országos Vízügyi Főigazgatóságtól, mint közfeladatot ellátó szervtől származnak."
+  },
+  "vizszint": {
+    "allomas": "Balaton átlag",
+    "ertek_cm": 42.0,
+    "meres_utc": "2026-12-25T06:00:00Z",
+    "forras": "Az adatok az Országos Vízügyi Főigazgatóságtól, mint közfeladatot ellátó szervtől származnak."
+  },
+  "hibak": [],
+  "frissitve_utc": "2026-12-25T13:34:19Z"
+}
