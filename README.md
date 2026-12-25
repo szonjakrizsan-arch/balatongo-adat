@@ -1,0 +1,1 @@
+# balatongo-adat
