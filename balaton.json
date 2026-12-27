@@ -14,15 +14,15 @@
   "vizho": {
     "allomas": "Siófok",
     "ertek_c": 3.9,
-    "meres_utc": "2026-12-26T06:00:00Z",
+    "meres_utc": "2026-12-27T06:00:00Z",
     "forras": "Az adatok az Országos Vízügyi Főigazgatóságtól, mint közfeladatot ellátó szervtől származnak."
   },
   "vizszint": {
     "allomas": "Balaton átlag",
     "ertek_cm": 42.0,
-    "meres_utc": "2026-12-26T06:00:00Z",
+    "meres_utc": "2026-12-27T06:00:00Z",
     "forras": "Az adatok az Országos Vízügyi Főigazgatóságtól, mint közfeladatot ellátó szervtől származnak."
   },
   "hibak": [],
-  "frissitve_utc": "2026-12-26T10:30:37Z"
+  "frissitve_utc": "2026-12-27T12:00:23Z"
 }
