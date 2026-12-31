@@ -1,7 +1,10 @@
-import re, urllib.request, json, sys
+import json, sys
 sys.path.insert(0,'.')
 import postas
-UA={"User-Agent":"BalatonGo-felderites/1.0"}
-def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read().decode("utf-8","replace")
-js=get("https://data.vizugy.hu/main.a3f96ef0895b2a08.js")
-i=js.find("loadStations(t){"); print("LOAD", js[i:i+900])
+tok=postas.vizugy_token()
+h={"Authorization":f"Bearer {tok}","Origin":"https://data.vizugy.hu","Referer":"https://data.vizugy.hu/"}
+for t in (11,14):
+    r=json.loads(postas.http(f"https://vmservice.vizugy.hu/vraquery/Vra/InternetVmo/{t}/false",headers=h))
+    for a in r:
+        if (a.get("Mdr") or "").lower().startswith("balaton") or (a.get("Lat") and 46.6<a["Lat"]<47.1 and 17.2<a["Lon"]<18.2):
+            print("ST",t,a.get("Tsz"),a.get("Nev"),a.get("Mdr"),a.get("Lat"),a.get("Lon"),a.get("Npt"),a.get("LKV"),a.get("LNV"))
