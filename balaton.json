@@ -1,5 +1,5 @@
 {
-  "leiras": "BalatonGo – balatoni viharjelzés, vízhőmérséklet és vízszint. Automatikusan frissül.",
+  "leiras": "BalatonGo – balatoni viharjelzés, vízhőmérséklet, vízszint, parti szél- és hőmérsékletmérések. Automatikusan frissül.",
   "viharjelzes": {
     "medencek": {
       "nyugati": 0,
@@ -21,8 +21,124 @@
     "allomas": "Balaton átlag",
     "ertek_cm": 43.0,
     "meres_utc": "2026-12-31T06:00:00Z",
+    "valtozas_24h_cm": 0,
     "forras": "Az adatok az Országos Vízügyi Főigazgatóságtól, mint közfeladatot ellátó szervtől származnak."
   },
+  "vizmercek": {
+    "allomasok": [
+      {
+        "nev": "Siófok",
+        "lat": 46.9073,
+        "lon": 18.0448,
+        "ertek_cm": 47.0,
+        "valtozas_24h_cm": 2,
+        "meres_utc": "2026-12-31T15:45:00Z"
+      },
+      {
+        "nev": "Tihany rév",
+        "lat": 46.8885,
+        "lon": 17.8914,
+        "ertek_cm": 45.0,
+        "valtozas_24h_cm": 3,
+        "meres_utc": "2026-12-31T15:45:00Z"
+      },
+      {
+        "nev": "Balatonakali",
+        "lat": 46.8788,
+        "lon": 17.7421,
+        "ertek_cm": 39.0,
+        "valtozas_24h_cm": -3,
+        "meres_utc": "2026-12-31T15:45:00Z"
+      }
+    ],
+    "forras": "Az adatok az Országos Vízügyi Főigazgatóságtól, mint közfeladatot ellátó szervtől származnak."
+  },
+  "parti_allomasok": {
+    "allomasok": [
+      {
+        "nev": "Siófok",
+        "lat": 46.9108,
+        "lon": 18.0408,
+        "leg_c": 13.0,
+        "szel_kmh": 16,
+        "lokes_kmh": 33,
+        "irany_fok": 176,
+        "meres_utc": "2026-12-31T16:30:00Z",
+        "viz_c": 4.6
+      },
+      {
+        "nev": "Szántód kikötő",
+        "lat": 46.88,
+        "lon": 17.8983,
+        "leg_c": null,
+        "szel_kmh": 27,
+        "lokes_kmh": 33,
+        "irany_fok": 183,
+        "meres_utc": "2026-12-31T16:30:00Z"
+      },
+      {
+        "nev": "Balatonakali",
+        "lat": 46.8803,
+        "lon": 17.7367,
+        "leg_c": 8.9,
+        "szel_kmh": 7,
+        "lokes_kmh": 12,
+        "irany_fok": 206,
+        "meres_utc": "2026-12-31T16:30:00Z"
+      },
+      {
+        "nev": "Balatonlelle",
+        "lat": 46.795,
+        "lon": 17.7275,
+        "leg_c": 12.3,
+        "szel_kmh": null,
+        "lokes_kmh": null,
+        "irany_fok": null,
+        "meres_utc": "2026-12-31T16:30:00Z"
+      },
+      {
+        "nev": "Fonyód",
+        "lat": 46.7492,
+        "lon": 17.5525,
+        "leg_c": 12.7,
+        "szel_kmh": 7,
+        "lokes_kmh": 18,
+        "irany_fok": 163,
+        "meres_utc": "2026-12-31T16:30:00Z"
+      },
+      {
+        "nev": "Balatonederics",
+        "lat": 46.8136,
+        "lon": 17.3786,
+        "leg_c": 13.9,
+        "szel_kmh": null,
+        "lokes_kmh": null,
+        "irany_fok": null,
+        "meres_utc": "2026-12-31T16:30:00Z"
+      },
+      {
+        "nev": "Keszthely",
+        "lat": 46.7356,
+        "lon": 17.2386,
+        "leg_c": 13.7,
+        "szel_kmh": 15,
+        "lokes_kmh": 29,
+        "irany_fok": 187,
+        "meres_utc": "2026-12-31T16:30:00Z"
+      },
+      {
+        "nev": "Balatonkenese",
+        "lat": 47.025,
+        "lon": 18.1281,
+        "leg_c": 10.2,
+        "szel_kmh": null,
+        "lokes_kmh": null,
+        "irany_fok": null,
+        "meres_utc": "2026-12-31T16:30:00Z"
+      }
+    ],
+    "forras": "Adatbázis: Meteorológiai Adattár, HungaroMet Nonprofit Zrt."
+  },
   "hibak": [],
-  "frissitve_utc": "2026-12-31T09:16:13Z"
+  "frissitve_utc": "2026-12-31T16:49:08Z"
 }
