@@ -1,31 +1,22 @@
-import re, urllib.request, json, sys
-UA={"User-Agent":"BalatonGo-felderites/1.0"}
-def get(u,h=None):
-    r=urllib.request.Request(u,headers={**UA,**(h or {})}); return urllib.request.urlopen(r,timeout=40).read()
-print("== data.vizugy.hu endpointok")
-try:
-    html=get("https://data.vizugy.hu/").decode("utf-8","replace")
-    srcs=re.findall(r'src="([^"]+\.js)"',html)
-    found=set()
-    for s in srcs:
-        u=s if s.startswith("http") else "https://data.vizugy.hu/"+s.lstrip("/")
-        try: js=get(u).decode("utf-8","replace")
-        except Exception as e: print("hiba",u,e); continue
-        for m in re.findall(r'["\'`]([^"\'`]*(?:vraquery|AuthApi|/api/)[^"\'`]*)["\'`]',js): found.add(m[:160])
-        for m in re.findall(r'["\'`](/?(?:TS|Allomas|Station|Torzs|Meta|Lista|List)[A-Za-z/]{2,60})["\'`]',js): found.add(m)
-    for f in sorted(found): print(f)
-except Exception as e: print("hiba",e)
-print("== HungaroMet 10 perces lista")
-try:
-    t=get("https://odp.met.hu/weather/weather_reports/synoptic/hungary/10_minutes/csv/").decode("utf-8","replace")
-    names=re.findall(r'href="([^"]+)"',t); print(names[:5], names[-5:], len(names))
-    last=[n for n in names if n.endswith(".zip") or n.endswith(".csv")][-1]
-    import zipfile,io
-    raw=get("https://odp.met.hu/weather/weather_reports/synoptic/hungary/10_minutes/csv/"+last)
-    if last.endswith(".zip"):
-        z=zipfile.ZipFile(io.BytesIO(raw)); raw=z.read(z.namelist()[0])
-    txt=raw.decode("utf-8","replace").splitlines()
-    print("\n".join(txt[:6]))
-    for l in txt:
-        if re.search(r'Balaton|Siófok|Keszthely|Fonyód|Tihany|Kenese|Szántód|Zamárdi|Révfülöp|Badacsony|Sió',l): print(l)
-except Exception as e: print("hiba",e)
+import json, sys
+sys.path.insert(0,'.')
+import postas
+from datetime import datetime, timedelta, timezone
+tok=postas.vizugy_token()
+ids=list(range(2860,2930))+list(range(3440,3500))+list(range(142290,142315))+list(range(1500,1520))
+def q(kod, allomasok):
+    most=datetime.now(timezone.utc)
+    t={"torzsszamList":allomasok,"adatFajtaKod":kod,"adatTipusKod":100,
+       "startTime":(most-timedelta(hours=48)).strftime("%Y-%m-%d %H:%M:%S"),"endTime":most.strftime("%Y-%m-%d %H:%M:%S"),
+       "dataExtFilter":0,"valueFilter":"Relativ","amKodFilter":[0]}
+    return json.loads(postas.http(postas.VIZUGY_LEKERDEZES,data=json.dumps(t).encode(),headers={"Authorization":f"Bearer {tok}","Content-Type":"application/json","Origin":"https://data.vizugy.hu","Referer":"https://data.vizugy.hu/"}))
+first=True
+for kod in (68,85,1,2,3,10,20,30,40,50,60,61,62,63,64,65,66,67,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,86,87,88,89,90):
+    try: r=q(kod,ids)
+    except Exception as e: print(kod,"hiba",e); continue
+    for t in r:
+        if first: print("KULCSOK",{k:v for k,v in t.items() if k!="TsItemList"}); first=False
+        sor=[x for x in t.get("TsItemList",[]) if x.get("Adat") is not None]
+        if sor:
+            u=max(sor,key=lambda x:x["UTCTime"])
+            print(kod, t.get("ItemId"), {k:v for k,v in t.items() if k not in("TsItemList",)} , u["Adat"], u["UTCTime"], len(sor))
