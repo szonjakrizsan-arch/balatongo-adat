@@ -13,14 +13,14 @@
   },
   "vizho": {
     "allomas": "Siófok",
-    "ertek_c": 4.6,
-    "meres_utc": "2027-01-01T06:00:00Z",
+    "ertek_c": 4.5,
+    "meres_utc": "2027-01-02T06:00:00Z",
     "forras": "Az adatok az Országos Vízügyi Főigazgatóságtól, mint közfeladatot ellátó szervtől származnak."
   },
   "vizszint": {
     "allomas": "Balaton átlag",
     "ertek_cm": 43.0,
-    "meres_utc": "2027-01-01T06:00:00Z",
+    "meres_utc": "2027-01-02T06:00:00Z",
     "valtozas_24h_cm": 0,
     "forras": "Az adatok az Országos Vízügyi Főigazgatóságtól, mint közfeladatot ellátó szervtől származnak."
   },
@@ -30,25 +30,25 @@
         "nev": "Siófok",
         "lat": 46.9073,
         "lon": 18.0448,
-        "ertek_cm": 48.0,
-        "valtozas_24h_cm": 1,
-        "meres_utc": "2027-01-01T23:45:00Z"
+        "ertek_cm": 45.0,
+        "valtozas_24h_cm": -3,
+        "meres_utc": "2027-01-02T13:45:00Z"
       },
       {
         "nev": "Tihany rév",
         "lat": 46.8885,
         "lon": 17.8914,
-        "ertek_cm": 46.0,
-        "valtozas_24h_cm": 4,
-        "meres_utc": "2027-01-01T23:00:00Z"
+        "ertek_cm": 42.0,
+        "valtozas_24h_cm": 0,
+        "meres_utc": "2027-01-02T13:45:00Z"
       },
       {
         "nev": "Balatonakali",
         "lat": 46.8788,
         "lon": 17.7421,
-        "ertek_cm": 42.0,
-        "valtozas_24h_cm": 1,
-        "meres_utc": "2027-01-01T22:00:00Z"
+        "ertek_cm": 46.0,
+        "valtozas_24h_cm": 2,
+        "meres_utc": "2027-01-02T13:45:00Z"
       }
     ],
     "forras": "Az adatok az Országos Vízügyi Főigazgatóságtól, mint közfeladatot ellátó szervtől származnak."
@@ -59,72 +59,72 @@
         "nev": "Siófok",
         "lat": 46.9108,
         "lon": 18.0408,
-        "leg_c": 5.9,
-        "szel_kmh": 4,
-        "lokes_kmh": 6,
-        "irany_fok": 339,
-        "meres_utc": "2027-01-02T07:20:00Z",
-        "viz_c": 4.6
+        "leg_c": 5.4,
+        "szel_kmh": 10,
+        "lokes_kmh": 22,
+        "irany_fok": 82,
+        "meres_utc": "2027-01-02T14:40:00Z",
+        "viz_c": 4.5
       },
       {
         "nev": "Szántód kikötő",
         "lat": 46.88,
         "lon": 17.8983,
         "leg_c": null,
-        "szel_kmh": 10,
-        "lokes_kmh": 13,
-        "irany_fok": 280,
-        "meres_utc": "2027-01-02T07:20:00Z"
+        "szel_kmh": 18,
+        "lokes_kmh": 24,
+        "irany_fok": 65,
+        "meres_utc": "2027-01-02T14:40:00Z"
       },
       {
         "nev": "Balatonakali",
         "lat": 46.8803,
         "lon": 17.7367,
-        "leg_c": 5.8,
-        "szel_kmh": 4,
-        "lokes_kmh": 8,
-        "irany_fok": 345,
-        "meres_utc": "2027-01-02T07:20:00Z"
+        "leg_c": 5.1,
+        "szel_kmh": 8,
+        "lokes_kmh": 14,
+        "irany_fok": 78,
+        "meres_utc": "2027-01-02T14:40:00Z"
       },
       {
         "nev": "Balatonlelle",
         "lat": 46.795,
         "lon": 17.7275,
-        "leg_c": 5.4,
+        "leg_c": 5.0,
         "szel_kmh": null,
         "lokes_kmh": null,
         "irany_fok": null,
-        "meres_utc": "2027-01-02T07:20:00Z"
+        "meres_utc": "2027-01-02T14:40:00Z"
       },
       {
         "nev": "Fonyód",
         "lat": 46.7492,
         "lon": 17.5525,
-        "leg_c": 5.9,
-        "szel_kmh": 5,
-        "lokes_kmh": 11,
-        "irany_fok": 170,
-        "meres_utc": "2027-01-02T07:20:00Z"
+        "leg_c": 4.8,
+        "szel_kmh": 21,
+        "lokes_kmh": 33,
+        "irany_fok": 80,
+        "meres_utc": "2027-01-02T14:40:00Z"
       },
       {
         "nev": "Balatonederics",
         "lat": 46.8136,
         "lon": 17.3786,
-        "leg_c": 5.4,
+        "leg_c": 4.6,
         "szel_kmh": null,
         "lokes_kmh": null,
         "irany_fok": null,
-        "meres_utc": "2027-01-02T07:20:00Z"
+        "meres_utc": "2027-01-02T14:40:00Z"
       },
       {
         "nev": "Keszthely",
         "lat": 46.7356,
         "lon": 17.2386,
-        "leg_c": 5.6,
-        "szel_kmh": 4,
-        "lokes_kmh": 7,
-        "irany_fok": 69,
-        "meres_utc": "2027-01-02T07:20:00Z"
+        "leg_c": 4.9,
+        "szel_kmh": 10,
+        "lokes_kmh": 28,
+        "irany_fok": 41,
+        "meres_utc": "2027-01-02T14:40:00Z"
       },
       {
         "nev": "Balatonkenese",
@@ -134,13 +134,11 @@
         "szel_kmh": null,
         "lokes_kmh": null,
         "irany_fok": null,
-        "meres_utc": "2027-01-02T07:20:00Z"
+        "meres_utc": "2027-01-02T14:40:00Z"
       }
     ],
     "forras": "Adatbázis: Meteorológiai Adattár, HungaroMet Nonprofit Zrt."
   },
-  "hibak": [
-    "vízügy belépés: The read operation timed out"
-  ],
-  "frissitve_utc": "2027-01-02T07:39:35Z"
+  "hibak": [],
+  "frissitve_utc": "2027-01-02T14:50:46Z"
 }
